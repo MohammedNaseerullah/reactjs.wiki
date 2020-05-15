@@ -18,3 +18,4 @@ Start here for Slack access.
 
 Project-wide discussions.
    
+[[/images/Customer_Data1.jpg|ALT TEXT]]
