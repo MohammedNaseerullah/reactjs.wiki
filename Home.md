@@ -18,4 +18,4 @@ Start here for Slack access.
 
 Project-wide discussions.
    
-[[/images/path/to/image.ext|ALT TEXT]]
+[[images/Customer_Data1.JPG]]	
